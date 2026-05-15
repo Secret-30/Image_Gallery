@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Photo Gallery</h1>
+        
+        <div class="folder-management">
+            <input type="text" id="folderName" placeholder="New Folder Name...">
+            <button class="btn-action" onclick="createNewFolder()">Create Folder</button>
+        </div>
+
+        <div id="filterContainer" class="filter-buttons">
+            <button class="btn active" onclick="filterSelection('all')">ALL</button>
+            <button class="btn" onclick="filterSelection('nature')">NATURE</button>
+            <button class="btn" onclick="filterSelection('city')">CITY</button>
+            <button class="btn" onclick="filterSelection('pintrest')">PINTEREST</button>
+        </div>
+
+        <div class="gallery" id="imageGallery">
+            <div class="column nature">
+                <span class="delete-icon" onclick="deleteImage(this)">&times;</span>
+                <img src="images/nature1.jpg" alt="Nature 1" onclick="openLightbox(this.src)">
+            </div>
+            <div class="column nature">
+                <span class="delete-icon" onclick="deleteImage(this)">&times;</span>
+                <img src="images/nature2.jfif" alt="Nature 2" onclick="openLightbox(this.src)">
+            </div>
+            <div class="column nature">
+                <span class="delete-icon" onclick="deleteImage(this)">&times;</span>
+                <img src="images/nature3.jfif" alt="Nature 3" onclick="openLightbox(this.src)">
+            </div>
+            <div class="column nature">
+                <span class="delete-icon" onclick="deleteImage(this)">&times;</span>
+                <img src="images/nature4.jpg" alt="Nature 4" onclick="openLightbox(this.src)">
+            </div>
+            <div class="column nature">
+                <span class="delete-icon" onclick="deleteImage(this)">&times;</span>
+                <img src="images/nature5.jpg" alt="Nature 5" onclick="openLightbox(this.src)">
+            </div>
+
+            <div class="column city">
+                <span class="delete-icon" onclick="deleteImage(this)">&times;</span>
+                <img src="images/city1.jfif" alt="City 1" onclick="openLightbox(this.src)">
+            </div>
+            <div class="column city">
+                <span class="delete-icon" onclick="deleteImage(this)">&times;</span>
+                <img src="images/city2.avif" alt="City 2" onclick="openLightbox(this.src)">
+            </div>
+            <div class="column city">
+                <span class="delete-icon" onclick="deleteImage(this)">&times;</span>
+                <img src="images/city3.webp" alt="City 3" onclick="openLightbox(this.src)">
+            </div>
+
+            <div class="column pintrest">
+                <span class="delete-icon" onclick="deleteImage(this)">&times;</span>
+                <img src="images/pintrest1.jpg" alt="Pintrest 1" onclick="openLightbox(this.src)">
+            </div>
+            <div class="column pintrest">
+                <span class="delete-icon" onclick="deleteImage(this)">&times;</span>
+                <img src="images/pintrest2.jpg" alt="Pintrest 2" onclick="openLightbox(this.src)">
+            </div>
+            <div class="column pintrest">
+                <span class="delete-icon" onclick="deleteImage(this)">&times;</span>
+                <img src="images/pintrest3.webp" alt="Pintrest 3" onclick="openLightbox(this.src)">
+            </div>
+             <div class="column pintrest">
+                <span class="delete-icon" onclick="deleteImage(this)">&times;</span>
+                <img src="images/pintrest4.jfif" alt="Pintrest 3" onclick="openLightbox(this.src)">
+            </div>
+        </div>
+    </div>
+
+    <div id="lightbox" class="modal">
+        <span class="close" onclick="closeLightbox()">&times;</span>
+        <img class="modal-content" id="full-img">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
